@@ -13,6 +13,11 @@
   <img alt="Meta Global AI Developer Hackathon 2026" src="https://img.shields.io/badge/Meta%20Global%20AI%20Hackathon-2026%20%C2%B7%20Indie-f5f5f5?style=flat-square&labelColor=0a0a0a">
 </p>
 
+<p align="center">
+  <a href="https://github.com/F0rger123/vault-hackathon-2026/stargazers"><img src="https://img.shields.io/github/stars/F0rger123/vault-hackathon-2026?style=flat-square&labelColor=0a0a0a&color=2f7d4f&logo=github&logoColor=white" alt="GitHub stars"></a><br>
+  <sub>⭐ If private document search matters to you, a star helps others find it.</sub>
+</p>
+
 <h3 align="center">Point it at a drawer full of drawings, inspection reports and contracts.<br>It reads every page, proves every fact with a quote, and redlines the places where your documents disagree.<br>Nothing leaves the machine.</h3>
 
 <p align="center">
